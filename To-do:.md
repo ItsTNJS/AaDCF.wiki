@@ -3,4 +3,7 @@
 * Word severity levels
 * Permission bypass
 * Edit list via command
-* Config reload command (honestly dont know why its not alr added, im just too lazy to spend 1 minute doing it)
+* ~~Config reload command (honestly dont know why its not alr added, im just too lazy to spend 1 minute doing it)~~
+* Block repeated messages (or spamming, we dont advertise it seperately)
+* Algorithm to check if numbers resemble words
+* Advertisements
