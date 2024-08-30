@@ -7,3 +7,5 @@
 * Block repeated messages (or spamming, we dont advertise it seperately)
 * Algorithm to check if numbers resemble words
 * Advertisements
+* Different file for the blocked words list (`blocked.yml`?)
+* Translations
