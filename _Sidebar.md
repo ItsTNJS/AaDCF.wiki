@@ -1,2 +1,2 @@
 # Docs
- - [Substitution Blocking](https://www.google.com)
+ - [Substitution Blocking](https://github.com/ItsTNJS/AaDCF/wiki/Substitution-blocking)
