@@ -1,2 +1,2 @@
 # Docs
- - [Substitution Blocking](https://github.com/ItsTNJS/AaDCF/wiki/Substitution-blocking)
+ - [L33tGuard](https://github.com/ItsTNJS/AaDCF/wiki/L33tGuard)
